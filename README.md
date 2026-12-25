@@ -1,5 +1,10 @@
 # CYD Monitor Installer
 
+![License](https://img.shields.io/badge/license-MIT-green)
+![ESP32](https://img.shields.io/badge/ESP32-CYD-E7352C?logo=espressif&logoColor=white)
+![Web Installer](https://img.shields.io/badge/instalador-web-2496ED)
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+
 Esta rama (`web`) aloja el **instalador web** de CYD Monitor, el panel táctil para
 la **ESP32-2432S028R (Cheap Yellow Display)** que vigila una Raspberry Pi 5, un
 servidor Proxmox VE o ambos.
@@ -65,3 +70,9 @@ python web/build_site.py --artifacts artifacts --out site
 python -m http.server 8000 --directory site
 ```
 Después abre <http://localhost:8000>. Web Serial funciona en `localhost` y en HTTPS.
+
+---
+
+## Licencia
+
+Distribuido bajo licencia [MIT](LICENSE). © 2026 Miguel Ángel Roldán de Haro ([Mayky23](https://github.com/Mayky23)).

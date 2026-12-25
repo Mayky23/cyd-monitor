@@ -3,7 +3,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![ESP32](https://img.shields.io/badge/ESP32-CYD-E7352C?logo=espressif&logoColor=white)
 ![Web Installer](https://img.shields.io/badge/instalador-web-2496ED)
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-1.1-blue)
 
 Esta rama (`web`) aloja el **instalador web** de CYD Monitor, el panel táctil para
 la **ESP32-2432S028R (Cheap Yellow Display)** que vigila una Raspberry Pi 5, un
